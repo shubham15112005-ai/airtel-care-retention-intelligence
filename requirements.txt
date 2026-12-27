@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+requests
+streamlit
+pytest
+joblib
+sentence-transformers

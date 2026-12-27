@@ -1,0 +1,10 @@
+{
+    "subscribers": {
+        "raw_rows": 2450,
+        "exact_duplicates": 30,
+        "clean_rows": 2388,
+        "missing_values": 2075
+    },
+    "monthly_usage_clean_rows": 14400,
+    "tickets_clean_rows": 3568
+}
